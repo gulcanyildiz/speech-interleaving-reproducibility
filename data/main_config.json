@@ -1,0 +1,134 @@
+{
+  "bad_means": [
+    0,
+    4,
+    16,
+    64
+  ],
+  "bers": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "code": "BCH(31,16,7),t=3,g=0x8faf",
+  "code_sha256": "a4ac579992a6bd47266bdd0f9ea4f92b18a00af2fdd11ade01b22e52af647bc3",
+  "depths": [
+    1,
+    4,
+    16,
+    64
+  ],
+  "fs": 8000,
+  "inputs": [
+    {
+      "clip_id": "8224-274384-0011",
+      "sha256": "9867ca589c9a7bc23c2f35422e63cfff119f5c697853793b71b6caa65ab9b95a",
+      "speaker_id": "8224"
+    },
+    {
+      "clip_id": "908-157963-0020",
+      "sha256": "89330a3ff19c7fd6cb3a4d3058abc5e35726a593b89d9f9d523c94aab920d21b",
+      "speaker_id": "908"
+    },
+    {
+      "clip_id": "4992-41797-0001",
+      "sha256": "3a5bad8e51ef6ee3b85f7c2ca123975957ec12449dfeab54d80dcc0929df603b",
+      "speaker_id": "4992"
+    },
+    {
+      "clip_id": "7021-79759-0005",
+      "sha256": "3327e26b3e307a75fd4ceb57368ce994c7ae21b6b070123a196a46e9567efc96",
+      "speaker_id": "7021"
+    },
+    {
+      "clip_id": "5683-32865-0008",
+      "sha256": "52014366c3b76c7b2571f733a331503db1eb7ef871b9fc0ced83809f56b6f7ac",
+      "speaker_id": "5683"
+    },
+    {
+      "clip_id": "672-122797-0038",
+      "sha256": "63eddbc04799a437299f7d72c1919ab91a5dfa219eb2a6059cd0cc6c2f79923e",
+      "speaker_id": "672"
+    },
+    {
+      "clip_id": "4507-16021-0025",
+      "sha256": "05aa4773ac32ed6c59fc0a4a63372394cf9060856dd4dbda148c7e42b6c3b538",
+      "speaker_id": "4507"
+    },
+    {
+      "clip_id": "2300-131720-0037",
+      "sha256": "e34f55c152746fc87f0b028f22fc48fdf950c58a02a07602b8b3f91648bd1f17",
+      "speaker_id": "2300"
+    },
+    {
+      "clip_id": "3570-5694-0021",
+      "sha256": "f0d8c1714c53c63268ea918dbb6244062cae6699f055226f1b8ebdc5f5cf966e",
+      "speaker_id": "3570"
+    },
+    {
+      "clip_id": "1580-141083-0010",
+      "sha256": "b396c070fb5c6a5a1dfeb44ec70985838d08869f667ea641be79b30d2ccc27b3",
+      "speaker_id": "1580"
+    },
+    {
+      "clip_id": "7176-92135-0018",
+      "sha256": "c3f28f4d59ca5acfbd9a230a0db4ba722d02ecfeec072a68a64d2a811ed6f6ba",
+      "speaker_id": "7176"
+    },
+    {
+      "clip_id": "1320-122617-0003",
+      "sha256": "0fa3de8d32b7834e58ed68be7ab96306b4c15e2099fdafe7db442e7645c2c59f",
+      "speaker_id": "1320"
+    },
+    {
+      "clip_id": "8455-210777-0069",
+      "sha256": "a267a8f92ba08ce3e54175f43bbe83c6e0765a6f5238d19a2747edf8310aa78f",
+      "speaker_id": "8455"
+    },
+    {
+      "clip_id": "237-134500-0000",
+      "sha256": "26806464a60681a42ff0b676135cdfeb9f3e656e84806def36481ee64836c55e",
+      "speaker_id": "237"
+    },
+    {
+      "clip_id": "260-123440-0004",
+      "sha256": "6c61e3df7469ce545c9c4f407a4218dba39258e39705b2c6f071169d13535c7c",
+      "speaker_id": "260"
+    },
+    {
+      "clip_id": "4446-2271-0014",
+      "sha256": "afcdba21474ee3a410558af5003192a884244075e979595440d337c95187c4bc",
+      "speaker_id": "4446"
+    },
+    {
+      "clip_id": "2961-960-0012",
+      "sha256": "481b14cdb4b39c0b5139df4d25a01a1270561a3cf8c0d63e5046d264b77a19e8",
+      "speaker_id": "2961"
+    },
+    {
+      "clip_id": "1089-134691-0016",
+      "sha256": "4c5ac56597086bb72c8f7fc4fb7b46c30cf3cb2d86686e94bf33c32b16fe84d8",
+      "speaker_id": "1089"
+    },
+    {
+      "clip_id": "6829-68769-0034",
+      "sha256": "6a27b1fcebbe4f75aac05cbbaf1b5fe57ac7e9d46384a27f167c68552f098010",
+      "speaker_id": "6829"
+    },
+    {
+      "clip_id": "4970-29095-0016",
+      "sha256": "86641913031f1449ff61cd22ba10704483e74bfa16914bee82d2dcbd6a51bc3c",
+      "speaker_id": "4970"
+    }
+  ],
+  "mode": "analysis",
+  "p_bad": 0.5,
+  "p_good": 0.001,
+  "protocol": "OMUJEST-INTERLEAVING-v0.1",
+  "publication_data": true,
+  "repeats": 20,
+  "seconds": 5,
+  "seed": 20261120,
+  "source": "Haar-L1 approximation only, signed-8 fixed quantizer"
+}

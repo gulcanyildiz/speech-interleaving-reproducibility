@@ -1,0 +1,171 @@
+{
+  "speaker_count": 20,
+  "unique_speech_seconds": 100,
+  "all_input_hashes_verified": true,
+  "statistics": {
+    "peak": {
+      "min": 0.949999988079071,
+      "median": 0.949999988079071,
+      "max": 0.949999988079071,
+      "mean": 0.949999988079071
+    },
+    "rms": {
+      "min": 0.07795626144628476,
+      "median": 0.11907164053372381,
+      "max": 0.16748371344167148,
+      "mean": 0.12271843788519907
+    },
+    "rms_dbfs": {
+      "min": -22.162979930898622,
+      "median": -18.485520251233616,
+      "max": -15.520548370310674,
+      "mean": -18.39873858861066
+    },
+    "retained_frame_rms": {
+      "min": 0.08309913652888438,
+      "median": 0.12905119819623662,
+      "max": 0.17751575599404562,
+      "mean": 0.13146247922285442
+    },
+    "retained_frame_rms_dbfs": {
+      "min": -21.60806977767255,
+      "median": -17.784765460105127,
+      "max": -15.015261873294708,
+      "mean": -17.783124429393375
+    },
+    "crest_factor_db": {
+      "min": 15.075020367094076,
+      "median": 18.039992248017022,
+      "max": 21.717451927682028,
+      "mean": 17.953210585394064
+    },
+    "active_frame_count": {
+      "min": 151.0,
+      "median": 220.0,
+      "max": 249.0,
+      "mean": 218.25
+    },
+    "total_frame_count": {
+      "min": 250.0,
+      "median": 250.0,
+      "max": 250.0,
+      "mean": 250.0
+    },
+    "active_frame_pct": {
+      "min": 60.4,
+      "median": 88.0,
+      "max": 99.6,
+      "mean": 87.3
+    },
+    "quantizer_min": {
+      "min": -118.0,
+      "median": -102.0,
+      "max": -80.0,
+      "mean": -101.6
+    },
+    "quantizer_max": {
+      "min": 46.0,
+      "median": 102.5,
+      "max": 118.0,
+      "mean": 96.0
+    },
+    "occupied_quantizer_levels": {
+      "min": 118.0,
+      "median": 174.5,
+      "max": 204.0,
+      "mean": 171.4
+    },
+    "occupied_quantizer_levels_pct": {
+      "min": 46.27450980392157,
+      "median": 68.43137254901961,
+      "max": 80.0,
+      "mean": 67.2156862745098
+    },
+    "quantizer_span_pct": {
+      "min": 54.509803921568626,
+      "median": 81.56862745098039,
+      "max": 90.19607843137256,
+      "mean": 77.88235294117649
+    },
+    "quantizer_abs_p99": {
+      "min": 35.0,
+      "median": 54.0,
+      "max": 71.0,
+      "mean": 55.20149999999976
+    },
+    "quantizer_abs_p99_pct": {
+      "min": 27.559055118110237,
+      "median": 42.519685039370074,
+      "max": 55.90551181102362,
+      "mean": 43.46574803149587
+    },
+    "quantizer_zero_pct": {
+      "min": 8.795,
+      "median": 23.5475,
+      "max": 55.48,
+      "mean": 24.489250000000002
+    },
+    "overloaded_coefficient_count": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0,
+      "mean": 0.0
+    },
+    "haar_only_mse": {
+      "min": 0.0005047106956102866,
+      "median": 0.0009519139769459726,
+      "max": 0.002913066674459167,
+      "mean": 0.0011421158534811139
+    },
+    "quantization_only_mse": {
+      "min": 3.146228393952912e-06,
+      "median": 4.919512162548525e-06,
+      "max": 5.240252041206864e-06,
+      "mean": 4.791900467386789e-06
+    },
+    "source_only_mse": {
+      "min": 0.0005096247913238427,
+      "median": 0.0009565560780362293,
+      "max": 0.002918200268010748,
+      "mean": 0.001146907753948501
+    },
+    "quantization_only_snr_db": {
+      "min": 30.313998760512867,
+      "median": 34.58494117130494,
+      "max": 37.62952521231794,
+      "mean": 34.39842024045883
+    },
+    "quantization_share_source_mse_pct": {
+      "min": 0.1759164238265158,
+      "median": 0.48122451331691307,
+      "max": 0.9642575866042016,
+      "mean": 0.5157116822653169
+    }
+  },
+  "pooled_quantization_share_source_mse_pct": 0.4178104517028104,
+  "all_relative_activity_masks_gain_invariant": true,
+  "gains_checked": [
+    0.1,
+    0.5,
+    2.0,
+    10.0
+  ],
+  "total_overloaded_coefficients": 0,
+  "coefficient_count": 400000,
+  "definitions": {
+    "rms_dbfs": "20 log10(full-segment RMS), relative to sample amplitude 1; not integrated loudness",
+    "retained_frame_rms_dbfs": "20 log10(RMS of samples in 20 ms frames retained by the original SegSNR activity rule); not ITU-T P.56 ASL",
+    "crest_factor_db": "20 log10(peak amplitude / full-segment RMS)",
+    "occupied_quantizer_levels_pct": "100 times number of distinct encoded integer values / 255; encoder values run from -127 to 127",
+    "quantizer_abs_p99_pct": "99th percentile of absolute encoded integer magnitude, divided by 127 and multiplied by 100",
+    "quantization_only_snr_db": "10 log10(mean(haar_only squared) / mean((haar_only - quantized_noiseless) squared))",
+    "quantization_share_source_mse_pct": "100 quantization-only MSE / full source-only MSE; Haar projection and quantization errors are orthogonal for this transform"
+  },
+  "scope": "Descriptive source-input audit. No P.56 or BS.1770 normalization was performed, and no channel results were changed.",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "soundfile": "0.14.0",
+    "libsndfile": "1.2.2"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "scope": "Existing target raw BER .01, GE mean bad-state duration 16, all four depths",
+  "original_trial_rows": 25600,
+  "replayed_rows": 1600,
+  "new_channel_realizations": 0,
+  "original_code_sha256": "a4ac579992a6bd47266bdd0f9ea4f92b18a00af2fdd11ade01b22e52af647bc3",
+  "original_trials_sha256": "4f6df00621ac86e70ad12d01d156928351ca860709029195f342788d46b4cdac",
+  "original_config_sha256": "ca5f609d674d95b4c715ed2fa03f2dbf8ec6446e249d5875afafa695380cc01d",
+  "all_twenty_input_hashes_verified": true,
+  "max_replay_difference": {
+    "raw_ber": 0.0,
+    "decoded_ber": 0.0,
+    "payload_word_error_rate": 0.0,
+    "decoder_unresolved_rate": 0.0
+  },
+  "all_weight_at_most_three_words_have_correct_payload": true,
+  "summaries": [
+    {
+      "depth": 1,
+      "trials": 400,
+      "valid_codewords": 4000000,
+      "predecode_mean_errors": 0.30745075,
+      "expected_predecode_mean_errors": 0.31,
+      "codewords_above_t": 114849,
+      "codewords_above_t_rate": 0.028712249999999998,
+      "exact_ge_probability_above_t": 0.028893623014473135,
+      "decoded_payload_bit_errors": 514022,
+      "decoded_ber": 0.00803159375,
+      "payload_word_errors": 92103,
+      "payload_word_error_rate": 0.02302575,
+      "decoder_unresolved_rate": 0.02468925
+    },
+    {
+      "depth": 4,
+      "trials": 400,
+      "valid_codewords": 4000000,
+      "predecode_mean_errors": 0.30745075,
+      "expected_predecode_mean_errors": 0.31,
+      "codewords_above_t": 100671,
+      "codewords_above_t_rate": 0.02516775,
+      "exact_ge_probability_above_t": 0.025584852638941422,
+      "decoded_payload_bit_errors": 301215,
+      "decoded_ber": 0.004706484375,
+      "payload_word_errors": 72446,
+      "payload_word_error_rate": 0.0181115,
+      "decoder_unresolved_rate": 0.0220415
+    },
+    {
+      "depth": 16,
+      "trials": 400,
+      "valid_codewords": 4000000,
+      "predecode_mean_errors": 0.30745075,
+      "expected_predecode_mean_errors": 0.31,
+      "codewords_above_t": 17700,
+      "codewords_above_t_rate": 0.004425,
+      "exact_ge_probability_above_t": 0.0044958316181349205,
+      "decoded_payload_bit_errors": 42899,
+      "decoded_ber": 0.000670296875,
+      "payload_word_errors": 13897,
+      "payload_word_error_rate": 0.00347425,
+      "decoder_unresolved_rate": 0.00393175
+    },
+    {
+      "depth": 64,
+      "trials": 400,
+      "valid_codewords": 4000000,
+      "predecode_mean_errors": 0.30741175,
+      "expected_predecode_mean_errors": 0.31,
+      "codewords_above_t": 1178,
+      "codewords_above_t_rate": 0.00029449999999999995,
+      "exact_ge_probability_above_t": 0.00031226196408666574,
+      "decoded_payload_bit_errors": 2808,
+      "decoded_ber": 4.3874999999999996e-05,
+      "payload_word_errors": 1128,
+      "payload_word_error_rate": 0.00028199999999999997,
+      "decoder_unresolved_rate": 0.00023925000000000001
+    }
+  ],
+  "relative_ber_reduction_pct": 99.45371987969386,
+  "absolute_ber_decrease": 0.00798771875,
+  "absolute_ber_percentage_point_decrease": 0.7987718749999999,
+  "relative_payload_word_error_reduction_pct": 98.77528419269731,
+  "definitions": {
+    "payload_word": "One valid 16-bit message word, not a packet",
+    "predecode_denominator": "4,000,000 valid codewords per depth; 48 all-padding codewords per trial excluded",
+    "isolated_bad_run": "L is a mean, b is a realized run length; E[X_j|b,j]=p_B*m_j(b)",
+    "exact_ge_probability": "Stationary two-state emission recursion using transition matrix P^D between consecutive row bits"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5"
+  }
+}

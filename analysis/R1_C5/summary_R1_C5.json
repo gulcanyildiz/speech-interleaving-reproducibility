@@ -1,0 +1,130 @@
+{
+  "scope": "R1 Comment 5: delay derivation and standard STOI resampling/source-band limitations",
+  "source_inputs": 20,
+  "new_channel_realizations": 0,
+  "production_code_unchanged": true,
+  "original_code_sha256": "a4ac579992a6bd47266bdd0f9ea4f92b18a00af2fdd11ade01b22e52af647bc3",
+  "all_twenty_WAV_hashes_verified": true,
+  "original_noiseless_STOI_max_difference": 1.1102230246251565e-16,
+  "band_decomposition_max_difference": 3.3306690738754696e-16,
+  "internal_vs_explicit_resampling_max_difference": 0.0,
+  "band_centers_hz": [
+    150.0,
+    188.98815748423098,
+    238.11015779522992,
+    300.0,
+    377.97631496846196,
+    476.22031559045985,
+    600.0000000000001,
+    755.952629936924,
+    952.4406311809199,
+    1200.0000000000002,
+    1511.905259873848,
+    1904.8812623618398,
+    2400.0000000000005,
+    3023.810519747696,
+    3809.76252472368
+  ],
+  "summaries": {
+    "haar_unquantized": {
+      "stoi": 0.8750820508214521,
+      "lower_12_band_mean": 0.9794210608324946,
+      "upper_3_band_mean": 0.4577260107772814,
+      "band_means": [
+        0.9972351499892819,
+        0.9983999325856112,
+        0.9998293665497038,
+        0.9996401266634232,
+        0.9997466323561197,
+        0.997836832249644,
+        0.9973650302523771,
+        0.9867253001522889,
+        0.9634347053954455,
+        0.9355385030041823,
+        0.924254347872205,
+        0.9530468029196536,
+        0.6798946694248083,
+        0.46477788610889004,
+        0.22850547679814612
+      ]
+    },
+    "haar_quantized": {
+      "stoi": 0.8709703639745061,
+      "lower_12_band_mean": 0.9750548123300325,
+      "upper_3_band_mean": 0.45463257055240125,
+      "band_means": [
+        0.9916199717708791,
+        0.9962759626681681,
+        0.9980395973918694,
+        0.9981339960514616,
+        0.9987427106387681,
+        0.9968923842879216,
+        0.9950230153078561,
+        0.9813958112088464,
+        0.9573751567082882,
+        0.928845857853306,
+        0.9194497436236949,
+        0.9388635404493317,
+        0.6744552066587045,
+        0.4615941843234248,
+        0.22784832067507454
+      ]
+    }
+  },
+  "timing": [
+    {
+      "depth": 1,
+      "source_block_bits": 16,
+      "coded_block_bits": 31,
+      "collection_ms": 0.5,
+      "transmission_ms": 0.5,
+      "serial_first_sample_wait_ms": 1.0,
+      "serial_extra_wait_ms": 0.0,
+      "ideal_overlapped_block_period_ms": 0.5
+    },
+    {
+      "depth": 4,
+      "source_block_bits": 64,
+      "coded_block_bits": 124,
+      "collection_ms": 2.0,
+      "transmission_ms": 2.0,
+      "serial_first_sample_wait_ms": 4.0,
+      "serial_extra_wait_ms": 3.0,
+      "ideal_overlapped_block_period_ms": 2.0
+    },
+    {
+      "depth": 16,
+      "source_block_bits": 256,
+      "coded_block_bits": 496,
+      "collection_ms": 8.0,
+      "transmission_ms": 8.0,
+      "serial_first_sample_wait_ms": 16.0,
+      "serial_extra_wait_ms": 15.0,
+      "ideal_overlapped_block_period_ms": 8.0
+    },
+    {
+      "depth": 64,
+      "source_block_bits": 1024,
+      "coded_block_bits": 1984,
+      "collection_ms": 32.0,
+      "transmission_ms": 32.0,
+      "serial_first_sample_wait_ms": 64.0,
+      "serial_extra_wait_ms": 63.0,
+      "ideal_overlapped_block_period_ms": 32.0
+    }
+  ],
+  "definitions": {
+    "upper_band_group": "three standard STOI bands with centers above 2 kHz; group means are internal contributions, not separate validated STOI scores",
+    "latency": "Serial first-sample block wait is collection plus transmission; ideal overlap gives a block period, not automatically a first-sample latency",
+    "haar": "Pair-mean normalized analysis magnitude abs(cos(pi*f/8000)); downsampled coefficient rate 4 kHz; omitted detail prevents filter-bank alias cancellation",
+    "attribution": "Band differences are descriptive source distortion; they do not separate aliasing, image components, quantization and bandwidth loss causally"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "soundfile": "0.14.0",
+    "pystoi": "0.4.1",
+    "pystoi_source_sha256": "482b30bfa8e60f1453200315afcd5564fc9e9aa1d14aeb9710a58fd7a9f52658"
+  }
+}

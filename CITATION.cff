@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite these research materials and the accompanying manuscript when using this work."
+title: "Reproducibility materials: Interleaving Depth and the Tradeoff between Intelligibility and Delay in Wavelet Based Speech Transmission"
+type: software
+version: 1.0.0
+authors:
+  - family-names: "Yıldız"
+    given-names: "Doğan"
+  - family-names: "Yıldız"
+    given-names: "Gülcan"
+abstract: "Code, prepared LibriSpeech inputs, 25,600 main trial records, statistical diagnostics and figures for a controlled Haar/BCH speech interleaving study."

@@ -1,0 +1,11 @@
+{
+  "corpus": "LibriSpeech test-clean",
+  "license": "CC BY 4.0",
+  "source": "https://www.openslr.org/12/",
+  "archive_sha256": "39fde525e59672dc6d1551919b1478f724438a95aa55f874b576be21967e6c23",
+  "selection_seed": 20261120,
+  "pilot_speakers": 4,
+  "analysis_speakers": 20,
+  "selection": "hash-ranked speakers; first >=5s utterance in archive order",
+  "processing": "resample 8kHz; center 5s crop; DC removal; peak normalize to .95"
+}

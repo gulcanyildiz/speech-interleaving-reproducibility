@@ -1,0 +1,109 @@
+{
+  "scope": "Presentation-only redraw of Figures 2\u20135",
+  "input_summary_sha256": "880f3a640f1f8fd988eefa6c49895eea16069fdd372936f44d0dc4b0cfc4659f",
+  "input_source_only_sha256": "bca8fefeedd3d485b02834bb16c6fd2aa1af6fe0d2b49918118d15fd57c982d1",
+  "unique_condition_rows": 64,
+  "plot_point_occurrences": 256,
+  "all_plotted_means_exactly_equal_input": true,
+  "no_simulation_rerun": true,
+  "no_confidence_interval_recalculation": true,
+  "uncertainty": "STOI condition intervals retained in Table A2; all metric intervals remain in S1 full-precision CSV",
+  "source_only_means": {
+    "stoi": 0.8709703639745061,
+    "segsnr_db": 11.762411321974113
+  },
+  "figures": [
+    {
+      "figure": 2,
+      "file": "Figure_2_BER",
+      "panels": 4,
+      "curves": 16,
+      "mean_points": 64,
+      "line_width_pt": 1.0,
+      "markers": [
+        "o",
+        "s",
+        "^",
+        "D"
+      ],
+      "marker_size_pt": 4.4,
+      "shaded_collections": 0,
+      "errorbar_containers": 0,
+      "source_only_reference": null,
+      "canvas_inches": [
+        7.2,
+        4.8
+      ]
+    },
+    {
+      "figure": 3,
+      "file": "Figure_3_STOI",
+      "panels": 4,
+      "curves": 16,
+      "mean_points": 64,
+      "line_width_pt": 1.0,
+      "markers": [
+        "o",
+        "s",
+        "^",
+        "D"
+      ],
+      "marker_size_pt": 4.4,
+      "shaded_collections": 0,
+      "errorbar_containers": 0,
+      "source_only_reference": 0.8709703639745061,
+      "canvas_inches": [
+        7.2,
+        4.8
+      ]
+    },
+    {
+      "figure": 4,
+      "file": "Figure_4_Segmental_SNR",
+      "panels": 4,
+      "curves": 16,
+      "mean_points": 64,
+      "line_width_pt": 1.0,
+      "markers": [
+        "o",
+        "s",
+        "^",
+        "D"
+      ],
+      "marker_size_pt": 4.4,
+      "shaded_collections": 0,
+      "errorbar_containers": 0,
+      "source_only_reference": 11.762411321974113,
+      "canvas_inches": [
+        7.2,
+        4.8
+      ]
+    },
+    {
+      "figure": 5,
+      "file": "Figure_5_Quality_Delay",
+      "panels": 4,
+      "curves": 16,
+      "mean_points": 64,
+      "line_width_pt": 1.0,
+      "markers": [
+        "o",
+        "s",
+        "^",
+        "D"
+      ],
+      "marker_size_pt": 4.4,
+      "shaded_collections": 0,
+      "errorbar_containers": 0,
+      "source_only_reference": 0.8709703639745061,
+      "canvas_inches": [
+        7.2,
+        4.8
+      ]
+    }
+  ],
+  "environment": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5"
+  }
+}

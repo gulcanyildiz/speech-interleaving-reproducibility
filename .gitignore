@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+recomputed/
+.DS_Store
+Thumbs.db

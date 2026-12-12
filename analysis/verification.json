@@ -1,0 +1,18 @@
+{
+  "input_zip_sha256": "df6d1c322fdf335122a93cde7253535a4706b11bf3666d2808e3e9655692ec23",
+  "trials": 25600,
+  "conditions": 64,
+  "independent_speakers": 20,
+  "channel_repeats": 20,
+  "paired_error_streams": 6400,
+  "finite_metrics": true,
+  "equal_bit_budget": true,
+  "same_raw_ber_across_depths": true,
+  "pilot_analysis_speakers_disjoint": true,
+  "all_summary_means_CIs_and_paired_CIs_recomputed": true,
+  "max_summary_error": 3.552713678800501e-15,
+  "source_stoi_mean": 0.8709703639745061,
+  "payload_bits_evaluated_per_condition": 64000000,
+  "original_audio_present": false,
+  "code_sha256": "a4ac579992a6bd47266bdd0f9ea4f92b18a00af2fdd11ade01b22e52af647bc3"
+}

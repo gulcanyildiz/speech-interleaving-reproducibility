@@ -1,0 +1,42 @@
+{
+  "references": 34,
+  "verified_doi_records": 31,
+  "verified_non_doi_records": 3,
+  "technical_abbreviations_checked": 17,
+  "first_mention_order": {
+    "Figure": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "Table": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "A1",
+      "A2"
+    ],
+    "Equation": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  "numeric_results_unchanged": true,
+  "related_work_rows": 9,
+  "best_mean_cells": 144,
+  "equations": 8,
+  "figures": 6,
+  "tables": 8
+}
