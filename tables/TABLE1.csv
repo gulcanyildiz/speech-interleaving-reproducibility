@@ -1,0 +1,10 @@
+Study,Representation and impairment,Evaluation,Connection to this study
+Yıldız and Karagöl [6],Wavelet speech and block codes; AWGN and fading channels,BER and MSE,Source and channel coding context; the present experiment fixes the chain and varies bit dependence and depth.
+Luo [18],Wavelet audio coding for wireless transmission,Coding delay and complexity,Source-coding delay provides context for the interleaving waits evaluated here.
+Wilhelmsson and Milstein [10],BCH protection and imperfect interleaving; GE channel,Analytical and simulated coding performance,Finite-depth coding and delay context.
+Al-Lawati et al. [11],Block coding over binary Markov channels,Bit versus symbol interleaving,The present chain uses binary coding and bit interleaving with speech reconstruction.
+Hsu and Lee [19],DCT-compressed speech features; BCH and interleaving,Distributed speech recognition,Feature recovery and recognition differ from waveform STOI evaluation.
+James and Milner [20],Speech features under burst-like packet loss,Recognition with interleaving and interpolation,Packet losses and feature concealment differ from the bit-error model.
+Ramos-Muñoz et al. [21],Multi-flow packet interleaving for VoIP,Recognition-based intelligibility and delay,Router-level reordering differs from the fixed bit-level chain used here.
+Gómez et al. [22],iLBC speech over bursty packet losses,PESQ and recognition-based intelligibility,Application output and interleaving delay are evaluated jointly.
+Gómez et al. [23],"FEC, frame interleaving and concealment",Distributed recognition and combined latency,The present chain isolates fixed coding and depth without packet concealment.

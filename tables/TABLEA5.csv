@@ -1,0 +1,5 @@
+Diagnostic,Mean channel-induced MSE,Mean reconstruction SNR (dB)
+Noiseless source reference,0.00000000,11.5135
+Original decoded payload,0.03384643,-3.8297
+Offline sign-bit restoration,0.02695513,-2.8739
+Offline LSB restoration,0.03384332,-3.8293

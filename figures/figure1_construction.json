@@ -1,0 +1,209 @@
+{
+  "construction": "Explicit manually specified SVG primitives and editable text; deterministic code-assisted drawing",
+  "width_in": 6.9,
+  "height_in": 3.961111,
+  "viewbox": [
+    0,
+    0,
+    1080,
+    620
+  ],
+  "blocks": [
+    {
+      "id": "prepare",
+      "x": 50,
+      "y": 70,
+      "width": 220,
+      "height": 120,
+      "title": "Speech preparation",
+      "lines": [
+        "8 kHz; 5 s",
+        "Zero mean; peak 0.95",
+        "Clean waveform x[n]"
+      ]
+    },
+    {
+      "id": "source",
+      "x": 300,
+      "y": 70,
+      "width": 220,
+      "height": 120,
+      "title": "Haar source coding",
+      "lines": [
+        "Level-1 approximation",
+        "8-bit two’s complement",
+        "32 kbit/s source stream"
+      ]
+    },
+    {
+      "id": "bch-encode",
+      "x": 550,
+      "y": 70,
+      "width": 220,
+      "height": 120,
+      "title": "BCH encoder",
+      "lines": [
+        "BCH(31,16,7), t = 3",
+        "Systematic; rate 16/31",
+        "62 kbit/s coded stream"
+      ]
+    },
+    {
+      "id": "interleave",
+      "x": 800,
+      "y": 70,
+      "width": 220,
+      "height": 120,
+      "title": "Block interleaver",
+      "lines": [
+        "D × 31 bit matrix",
+        "Rows in; columns out",
+        "D = 1, 4, 16, 64"
+      ]
+    },
+    {
+      "id": "channel",
+      "x": 800,
+      "y": 270,
+      "width": 220,
+      "height": 120,
+      "title": "BSC / GE channel",
+      "lines": [
+        "Matched mean BER",
+        "GE: L = 4, 16, 64",
+        "Bit-domain error model"
+      ]
+    },
+    {
+      "id": "deinterleave",
+      "x": 550,
+      "y": 270,
+      "width": 220,
+      "height": 120,
+      "title": "Inverse interleaver",
+      "lines": [
+        "Inverse D × 31 mapping",
+        "Restore word order"
+      ]
+    },
+    {
+      "id": "bch-decode",
+      "x": 300,
+      "y": 270,
+      "width": 220,
+      "height": 120,
+      "title": "BCH decoder",
+      "lines": [
+        "Syndrome lookup; t = 3",
+        "Bounded-distance rule",
+        "Discard tail padding"
+      ]
+    },
+    {
+      "id": "reconstruct",
+      "x": 50,
+      "y": 270,
+      "width": 220,
+      "height": 120,
+      "title": "Source decoder",
+      "lines": [
+        "Inverse quantization",
+        "Zero Haar details",
+        "Received waveform y[n]"
+      ]
+    },
+    {
+      "id": "evaluation",
+      "x": 50,
+      "y": 470,
+      "width": 470,
+      "height": 110,
+      "title": "Waveform evaluation",
+      "lines": [
+        "Clean x[n], received y[n], source-only x₀[n]",
+        "MSE; reconstruction SNR; SegSNR; STOI"
+      ]
+    },
+    {
+      "id": "noiseless",
+      "x": 600,
+      "y": 470,
+      "width": 420,
+      "height": 110,
+      "title": "Noiseless source reconstruction",
+      "lines": [
+        "Same quantized source payload",
+        "No channel errors; reference x₀[n]"
+      ]
+    }
+  ],
+  "text": [
+    "Transmitter",
+    "Channel and receiver",
+    "Speech preparation",
+    "8 kHz; 5 s",
+    "Zero mean; peak 0.95",
+    "Clean waveform x[n]",
+    "Haar source coding",
+    "Level-1 approximation",
+    "8-bit two’s complement",
+    "32 kbit/s source stream",
+    "BCH encoder",
+    "BCH(31,16,7), t = 3",
+    "Systematic; rate 16/31",
+    "62 kbit/s coded stream",
+    "Block interleaver",
+    "D × 31 bit matrix",
+    "Rows in; columns out",
+    "D = 1, 4, 16, 64",
+    "BSC / GE channel",
+    "Matched mean BER",
+    "GE: L = 4, 16, 64",
+    "Bit-domain error model",
+    "Inverse interleaver",
+    "Inverse D × 31 mapping",
+    "Restore word order",
+    "BCH decoder",
+    "Syndrome lookup; t = 3",
+    "Bounded-distance rule",
+    "Discard tail padding",
+    "Source decoder",
+    "Inverse quantization",
+    "Zero Haar details",
+    "Received waveform y[n]",
+    "Waveform evaluation",
+    "Clean x[n], received y[n], source-only x₀[n]",
+    "MSE; reconstruction SNR; SegSNR; STOI",
+    "Noiseless source reconstruction",
+    "Same quantized source payload",
+    "No channel errors; reference x₀[n]",
+    "Clean reference",
+    "Quantized payload bypass",
+    "y[n]",
+    "x₀[n]",
+    "Solid: transmission and reconstruction. Dashed: reference and evaluation paths."
+  ],
+  "no_raster_images": true,
+  "no_gradients": true,
+  "no_filters": true,
+  "svg_sha256": "a25eadc181de8220f461d8e1dd3c5ae0d806e1e47a95da55a04bc56f84f7f850",
+  "exports": {
+    "pdf": {
+      "path": "/workspace/scratch/8b9d832f9c04/R1_C6_revision/figures/Figure_1_Workflow.pdf",
+      "bytes": 28651
+    },
+    "eps": {
+      "path": "/workspace/scratch/8b9d832f9c04/R1_C6_revision/figures/Figure_1_Workflow.eps",
+      "bytes": 74557
+    },
+    "emf": {
+      "path": "/workspace/scratch/8b9d832f9c04/R1_C6_revision/figures/Figure_1_Workflow.emf",
+      "bytes": 720476
+    },
+    "png": {
+      "path": "/workspace/scratch/8b9d832f9c04/R1_C6_revision/figures/Figure_1_Workflow.png",
+      "bytes": 792118,
+      "role": "Compatibility preview only; vector SVG/EMF embedded in Word"
+    }
+  }
+}

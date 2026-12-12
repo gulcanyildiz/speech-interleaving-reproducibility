@@ -1,0 +1,21 @@
+Parameter,Setting
+Corpus,LibriSpeech test-clean; one utterance per speaker
+Distinct speech content,20 speakers × 5 s = 100 s
+Prepared waveform,"8 kHz mono; 40,000 samples; peak 0.95"
+Source representation,Level-one Haar approximation only; details omitted
+Quantization,Signed eight-bit two's complement; most significant bit first
+Channel code,"Systematic BCH(31,16,7), rate 16/31, t=3"
+Interleaving depth,"D = 1, 4, 16, 64"
+Source and coded rates,32 and 62 kbit/s nominal
+Source bits per recording,"160,000"
+Common payload padding,768 zero bits
+Coded bits per recording,"311,488"
+Channel conditions,"Independent BSC; GE with L = 4, 16, 64 bit intervals"
+GE state error probabilities,pG = 0.001; pB = 0.5
+Target raw BER,"0.005, 0.01, 0.02, 0.05"
+Channel repetitions,20 per speaker and condition
+Pairing,Same transmitted error mask across all depths
+Base seed,20261120; separate label-derived streams
+Main condition count,4 BER × 4 channels × 4 depths = 64
+Evaluation rows,"20 speakers × 20 repetitions × 64 conditions = 25,600"
+Confidence intervals,"2,000 percentile bootstrap draws at speaker level"

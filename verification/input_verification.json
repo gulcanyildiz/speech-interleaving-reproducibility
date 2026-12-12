@@ -1,0 +1,193 @@
+{
+  "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+  "official_checksum_url": "https://www.openslr.org/resources/12/md5sum.txt",
+  "expected_md5": "32fa31d27d2e1cad72775fee3f4849a9",
+  "actual_md5": "32fa31d27d2e1cad72775fee3f4849a9",
+  "archive_sha256": "39fde525e59672dc6d1551919b1478f724438a95aa55f874b576be21967e6c23",
+  "archive_sha256_matches_original_run": true,
+  "expected_inputs": 24,
+  "reconstructed_inputs": 24,
+  "main_inputs": 20,
+  "pilot_inputs": 4,
+  "original_file_hash_matches": 24,
+  "prepared_file_hash_matches": 24,
+  "selection_and_preprocessing_match": true,
+  "wav_header_timestamp_restorations": {
+    "2094-142345-0059": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553728,
+      "header_timestamp_restored": 1795162491,
+      "timestamp_byte_offset": 60
+    },
+    "8463-287645-0003": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553728,
+      "header_timestamp_restored": 1795162491,
+      "timestamp_byte_offset": 60
+    },
+    "5142-36377-0008": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162491,
+      "timestamp_byte_offset": 60
+    },
+    "2830-3980-0055": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162491,
+      "timestamp_byte_offset": 60
+    },
+    "8224-274384-0011": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "908-157963-0020": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "4992-41797-0001": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "7021-79759-0005": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "5683-32865-0008": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "672-122797-0038": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "4507-16021-0025": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "2300-131720-0037": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "3570-5694-0021": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "1580-141083-0010": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "7176-92135-0018": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553728,
+      "header_timestamp_restored": 1795162491,
+      "timestamp_byte_offset": 60
+    },
+    "1320-122617-0003": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553728,
+      "header_timestamp_restored": 1795162491,
+      "timestamp_byte_offset": 60
+    },
+    "8455-210777-0069": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162491,
+      "timestamp_byte_offset": 60
+    },
+    "237-134500-0000": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "260-123440-0004": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553728,
+      "header_timestamp_restored": 1795162491,
+      "timestamp_byte_offset": 60
+    },
+    "4446-2271-0014": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "2961-960-0012": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553728,
+      "header_timestamp_restored": 1795162491,
+      "timestamp_byte_offset": 60
+    },
+    "1089-134691-0016": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "6829-68769-0034": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    },
+    "4970-29095-0016": {
+      "restored": true,
+      "sample_data_unchanged": true,
+      "header_timestamp_before": 1795553729,
+      "header_timestamp_restored": 1795162492,
+      "timestamp_byte_offset": 60
+    }
+  },
+  "wav_header_note": "Only the PEAK creation timestamp was restored against the original full-file SHA-256; audio sample bytes were unchanged.",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "soundfile": "0.14.0",
+    "libsndfile": "1.2.2"
+  }
+}

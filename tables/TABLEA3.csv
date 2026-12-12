@@ -1,0 +1,8 @@
+Metric,Minimum,Median,Maximum
+Full-segment RMS level (dBFS),-22.16,-18.49,-15.52
+Retained-frame RMS level (dBFS),-21.61,-17.78,-15.02
+Crest factor (dB),15.08,18.04,21.72
+Occupied quantizer levels,118.0,174.5,204.0
+Occupied quantizer levels (%),46.27,68.43,80.00
+Quantization-only SNR (dB),30.31,34.58,37.63
+Quantization share of source MSE (%),0.176,0.481,0.964

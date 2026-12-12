@@ -1,0 +1,5 @@
+D,Coded block bits,Collection (ms),Transmission (ms),Serial block wait (ms),Extra wait (ms)
+1,31,0.5,0.5,1,0
+4,124,2,2,4,3
+16,496,8,8,16,15
+64,1984,32,32,64,63

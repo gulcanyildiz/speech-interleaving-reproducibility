@@ -1,0 +1,9 @@
+{
+  "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+  "official_checksum_url": "https://www.openslr.org/resources/12/md5sum.txt",
+  "archive_bytes": 346663984,
+  "expected_md5": "32fa31d27d2e1cad72775fee3f4849a9",
+  "actual_md5": "32fa31d27d2e1cad72775fee3f4849a9",
+  "sha256": "39fde525e59672dc6d1551919b1478f724438a95aa55f874b576be21967e6c23",
+  "md5_matches_official": true
+}
